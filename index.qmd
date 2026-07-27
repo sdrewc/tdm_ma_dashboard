@@ -1,0 +1,152 @@
+---
+title: "TDM Market Analysis"
+execute:
+    echo: false
+format: 
+    html:
+        toc: true
+        toc-expand: false
+        page-layout: article
+        title-block-banner: true
+        smooth-scroll: true
+reference-location: margin
+citation-location: margin
+---
+
+```{python}
+import pandas as pd
+from pathlib import Path
+import plotly.express as px
+
+category_orders = {
+    'market':[
+        'Employed resident, traveling for work',
+        'K-12 resident, traveling for school',
+        'College/university resident, traveling for school',
+        'Resident, discretionary travel',
+        'Worker, traveling for work',
+        'K-12 student, traveling for school',
+        'College/university student, traveling for school',
+        'Other-San Francisco superdistrict resident making discretionary travel',
+        'Other-county resident making discretionary travel'
+    ],
+    'superdistrict_name':['NW','NE','SW','SE'],
+    'tdm_strategy':[
+        'Congestion pricing',
+        'Telework/ hybrid work schedule',
+        'Transit subsidies',
+        'New resident/ employee kits',
+        'Require employees to pay for parking',
+        'Parking meter expansion',
+        'First/ last-mile connections to transit',
+        'Carpool subsidies',
+        'Emergency ride home program',
+    ]
+}
+
+df = pd.read_csv('./data/effects_by_market.csv')
+```
+
+## Potential Daily Vehicle Trip Reduction by Superdistrict and Market
+```{python}
+#| label: fig1_abs_effect
+#| column: screen-inset-left
+#| layout-nrow: 1
+
+fig1 = px.bar(
+    df,
+    x='change',
+    y='market',
+    color='tdm_strategy', 
+    facet_col='superdistrict_name',
+    facet_col_wrap=2,
+    category_orders=category_orders, 
+    height=800,
+)
+fig1.for_each_annotation(lambda a: a.update(text=a.text.split("=")[-1]))
+
+fig1.update_layout(legend=dict(
+    orientation='h',
+    title=None,
+    yanchor="top",
+    y=-0.1,
+    xanchor="left",
+    x=0.0
+))
+
+fig1.show()
+
+```
+
+## About the chart
+The chart above summarizes the potential effectiveness of *TDM Strategies* to reduce vehicle trips for a *Market* within a *Superdistrict*
+
+::: {.column-body}
+
+## What are superdistricts, markets, and submarkets?
+Travel and travelers are subdivided in 4 ways:
+
+:::
+
+::: {.column-margin}
+![San Francisco Superdistricts](./images/superdistricts.png)
+:::
+
+::: {.column-body}
+
+ - **Superdistricts** are geographical designations that subdivide San Francisco into 4 parts
+ - **Markets** are combinations of personal characeristics and travel purposes:
+    * Employed resident, traveling for work
+    * K-12 student resident, traveling for school
+    * College/university student resident, traveling for school
+    * Resident, discretionary travel
+    * Worker, traveling for work
+    * Other-San Francisco superdistrict resident making discretionary travel
+    * Other-county resident making discretionary travel
+- **Submarkets** breakdown trips based on distance and the availability of transit alternatives
+    * Short (< 2 miles)
+    * Long, transit competitive (>= 2 miles with a transit alternative that takes < 2x the travel time of driving)
+    * Long, transit un-competitive (>= 2 miles with a transit alternative that takes >= 2x the travel time of driving)
+- **OD Pair** classifies trips by origin and destination.  This is used to further breakdown submarkets for the purpose assessing travel costs by modal alternative.  
+    * San Franscico - San Francisco
+    * San Francisco - North Bay
+    * San Francisco - East Bay
+    * San Francisco - South Bay
+    * North Bay - San Francisco
+    * East Bay - San Francisco
+    * South Bay - san Francisco
+
+Note that in the above, *residents* are people who live in the superdistrict and *workers* are people who work in the superdistrict
+
+The chart above summarizes to combinations of *Superdistricts* and *Markets*.
+
+
+## How are vehicle trip reductions estimated?
+
+1. An estimate of baseline average daily vehicle trips is calculated by superdistrict, market, submarket, and OD pair using Bay Area Travel Study (BATS 2023) data.  
+2. For each combination of superdistrict, market, submarket, and OD pair, detailed monetary and time cost components and totals for driving and transit alternatives are estimated from the SF-CHAMP 7CE, SFTP+ 2023 Base Year model run (2023 Model).  
+3. Each superdistrict, market, submarket, and OD pair is matched with strategies that are judged by staff to be an appropriate match and can be quantified using TRIMMS 4.1 or another data source.
+4. TDM-adjusted vehicle trips are estimated by applying adjustment factors to baseline vehicle trips and baseline costs.  The adjustment factors come in 3 different types:
+    * fixed-effect: a fixed percentage change in driving demand
+    * elasticity: a percent change in demand for a given percent change in monetary or time costs
+    * cross-elasticity: a percent change in demand for a given percent change in monetary or time costs *of another alternative mode*
+5. The TDM-adjusted vehicle trips and baseline vehicle trips are summarized by superdistrict and market and presented for comparison in the graph above. 
+
+## Strategies
+TBD
+
+## Data sources
+- **Bay Area Travel Study 2023** - A regional travel diary survey composed of about 7,000 households.  Adults within each household provide detailed travel records for up to 7 days.  Children within each household provide 1 day of travel data reported by a household adult.  This is used to characterize travel and summarize by superdistricts, markets, and submarkets.  
+- **SF-CHAMP 7CE, SFTP+ 2023 Base Year** - a model run representing 2023 using SF-CHAMP 7CE.  This is used to estimate travel time and travel cost of available driving and transit alternatives.
+- **TRIMMS 4.1** - A sketch-planning model that estimates the effects of TDM strategies on trips by mode.  Outputs are summarized into mode shares, changes in mode shares, vehicle miles traveled (VMT), and changes in VMT, among other measures.  TRIMMS draws on literature to quantify effects of TDM measures.  
+- **Puget Sound Regional Council Work From Home Study** (real name needed)
+
+
+## Limitations
+Some TDM strategies included are already implemented.  For example, emergency ride home (ERH) is available for people who work in San Francisco and other Bay Area counties.  In this case, you could think about the removal of that strategy as having the opposite of the shown effect.  
+
+Other strategies, like telework / hybrid work schedules are already in place for some workers.  In this case, the model would understate the policy effects by under-representing the number of vehicle trips in the baseline.  On the other hand, the model could overstate the effect by representing an additional reduction in vehicle trips on top of the trips that are already averted in the baseline.  
+
+In general, we don't know which TDM strategies people have available to them and this tool cannot explicitly account for those confounding effects.  
+:::
+

@@ -1,0 +1,124 @@
+,superdistrict,market,tdm_strategy,drive_trips,drive_trips_adj,change,pct_change,superdistrict_name
+0,1,"College/university resident, traveling for school",Congestion pricing,2755.317281,2091.151069969613,-664.1662110303869,-0.24104890409910903,NE
+1,1,"College/university resident, traveling for school",Emergency ride home program,2755.317281,2754.32536677884,-0.9919142211601866,-0.0003600000000000677,NE
+2,1,"College/university resident, traveling for school",Transit subsidies,2755.317281,2617.5514169499997,-137.76586405000035,-0.05000000000000012,NE
+3,1,"College/university student, traveling for school",Congestion pricing,4352.519869,3681.5269300309387,-670.992938969061,-0.1541619473694035,NE
+4,1,"College/university student, traveling for school",Emergency ride home program,4487.0325793,4485.417247571452,-1.6153317285479716,-0.0003599999999999936,NE
+5,1,"College/university student, traveling for school",Transit subsidies,4487.0325793,4262.680950335,-224.3516289650006,-0.050000000000000135,NE
+6,1,"Employed resident, traveling for work",Carpool subsidies,42408.5460418,41857.2349432566,-551.3110985434032,-0.013000000000000076,NE
+7,1,"Employed resident, traveling for work",Congestion pricing,51484.9926728,49950.08370318948,-1534.908969610522,-0.029812745227823033,NE
+8,1,"Employed resident, traveling for work",Emergency ride home program,51484.9926728,51466.45807543779,-18.53459736220975,-0.000360000000000034,NE
+9,1,"Employed resident, traveling for work",New resident/ employee kits,51484.9926728,51420.69370901334,-64.2989637866558,-0.0012488875000000834,NE
+10,1,"Employed resident, traveling for work",Transit subsidies,51484.9926728,49592.55633543255,-1892.4363373674496,-0.03675704781380383,NE
+11,1,"K-12 resident, traveling for school",Congestion pricing,5104.344809,1915.0476295997873,-3189.297179400213,-0.6248200893044749,NE
+12,1,"K-12 resident, traveling for school",Transit subsidies,5104.344809,4849.1275685499995,-255.21724045000065,-0.05000000000000013,NE
+13,1,"K-12 student, traveling for school",Congestion pricing,28537.649662,19431.740181132744,-9105.909480867256,-0.3190840727501274,NE
+14,1,"K-12 student, traveling for school",Transit subsidies,28537.649662,27412.156368825883,-1125.4932931741168,-0.039438892358146606,NE
+15,1,Other-San Francisco superdistrict resident making discretionary travel,Congestion pricing,137275.54401027,95482.93204664848,-41792.61196362153,-0.30444324416951424,NE
+16,1,Other-San Francisco superdistrict resident making discretionary travel,New resident/ employee kits,137275.54401027,137104.10229929988,-171.44171097013168,-0.0012488875000000407,NE
+17,1,Other-San Francisco superdistrict resident making discretionary travel,Transit subsidies,137275.54401027,130667.63694515944,-6607.907065110572,-0.04813608361745931,NE
+18,1,Other-county resident making discretionary travel,Congestion pricing,83118.5846297,80978.64105152863,-2139.943578171369,-0.02574566912688649,NE
+19,1,Other-county resident making discretionary travel,Transit subsidies,83118.5846297,81478.55529401505,-1640.0293356849434,-0.019731199021150402,NE
+20,1,"Resident, discretionary travel",Congestion pricing,135656.02506865,99122.97412356405,-36533.05094508594,-0.26930651201520944,NE
+21,1,"Resident, discretionary travel",New resident/ employee kits,135656.02506865,135486.6059546421,-169.4191140079056,-0.0012488874999998672,NE
+22,1,"Resident, discretionary travel",Transit subsidies,135656.02506865,130062.15471423465,-5593.8703544153395,-0.04123569411373,NE
+23,1,"Worker, traveling for work",Carpool subsidies,63676.874966999996,62849.075592429,-827.7993745709973,-0.012999999999999958,NE
+24,1,"Worker, traveling for work",Congestion pricing,80922.143357,79638.91646441582,-1283.2268925841781,-0.015857549483372344,NE
+25,1,"Worker, traveling for work",Emergency ride home program,80922.143357,80893.01138539148,-29.131971608512686,-0.00035999999999990965,NE
+26,1,"Worker, traveling for work",New resident/ employee kits,80922.143357,80898.69682143167,-23.44653556832054,-0.0002897418999998886,NE
+27,1,"Worker, traveling for work",Require employees to pay for parking,80922.143357,78997.30301812373,-1924.8403388762672,-0.023786324225058518,NE
+28,1,"Worker, traveling for work",Telework/ hybrid work schedule,80922.143357,63767.16670652,-17154.97665047999,-0.21199360198355446,NE
+29,1,"Worker, traveling for work",Transit subsidies,80922.143357,77563.75590289698,-3358.387454103009,-0.04150146442966774,NE
+30,2,"College/university resident, traveling for school",Emergency ride home program,3100.7946173,3099.6783312377725,-1.116286062227573,-0.0003599999999998623,NW
+31,2,"College/university resident, traveling for school",First/ last-mile connections to transit,404.472524,403.59038842010733,-0.8821355798926902,-0.0021809530377215193,NW
+32,2,"College/university resident, traveling for school",Transit subsidies,3100.7946173,2945.754886435,-155.0397308649999,-0.04999999999999997,NW
+33,2,"College/university student, traveling for school",Emergency ride home program,17452.1267041,17445.843938486523,-6.282765613475931,-0.00035999999999999607,NW
+34,2,"College/university student, traveling for school",First/ last-mile connections to transit,12920.59963,12892.43565777685,-28.163972223150267,-0.0021797728456624476,NW
+35,2,"College/university student, traveling for school",Transit subsidies,17452.1267041,16744.98791341968,-707.1387906803175,-0.04051877474131508,NW
+36,2,"Employed resident, traveling for work",Carpool subsidies,35609.8352823,35146.9074236301,-462.92785866990016,-0.013000000000000003,NW
+37,2,"Employed resident, traveling for work",Emergency ride home program,44695.6137993,44679.52337833225,-16.090420967753744,-0.0003600000000001285,NW
+38,2,"Employed resident, traveling for work",First/ last-mile connections to transit,28066.114348,27987.8347514818,-78.27959651819765,-0.0027891141448219705,NW
+39,2,"Employed resident, traveling for work",New resident/ employee kits,44695.6137993,44639.79400592123,-55.81979337877419,-0.0012488875000000205,NW
+40,2,"Employed resident, traveling for work",Transit subsidies,44695.6137993,42749.235435847964,-1946.3783634520369,-0.04354741322475182,NW
+41,2,"K-12 resident, traveling for school",First/ last-mile connections to transit,4991.426043,4975.355173847347,-16.07086915265336,-0.003219694935717063,NW
+42,2,"K-12 resident, traveling for school",Transit subsidies,11245.365242,10683.0969799,-562.2682621000004,-0.05000000000000003,NW
+43,2,"K-12 student, traveling for school",First/ last-mile connections to transit,10475.40862,10446.611491450767,-28.797128549233094,-0.002749021980321861,NW
+44,2,"K-12 student, traveling for school",Transit subsidies,13496.5166702,12849.190888358004,-647.325781841997,-0.047962433393742065,NW
+45,2,Other-San Francisco superdistrict resident making discretionary travel,First/ last-mile connections to transit,46541.8773,46418.656498254786,-123.22080174521398,-0.00264752538774825,NW
+46,2,Other-San Francisco superdistrict resident making discretionary travel,New resident/ employee kits,86658.55811,86550.3313200084,-108.22678999160416,-0.0012488875000000177,NW
+47,2,Other-San Francisco superdistrict resident making discretionary travel,Parking meter expansion,86658.55811,80610.03529459887,-6048.522815401127,-0.0697971781127888,NW
+48,2,Other-San Francisco superdistrict resident making discretionary travel,Transit subsidies,86658.55811,82373.03935528561,-4285.518754714387,-0.04945292015215123,NW
+49,2,Other-county resident making discretionary travel,First/ last-mile connections to transit,5932.5851366,5752.332993068793,-180.25214353120646,-0.030383406117372645,NW
+50,2,Other-county resident making discretionary travel,Parking meter expansion,10581.83187081,10374.589896787345,-207.24197402265418,-0.019584697295591275,NW
+51,2,Other-county resident making discretionary travel,Transit subsidies,10581.83187081,10083.712909344864,-498.1189614651357,-0.047073036837714057,NW
+52,2,"Resident, discretionary travel",First/ last-mile connections to transit,42485.5831462,42357.30745746919,-128.275688730806,-0.0030192756985207873,NW
+53,2,"Resident, discretionary travel",New resident/ employee kits,90147.2841802,90034.7003638284,-112.58381637161074,-0.0012488875000001244,NW
+54,2,"Resident, discretionary travel",Transit subsidies,90147.2841802,85905.10616748195,-4242.178012718054,-0.047058300771858505,NW
+55,2,"Worker, traveling for work",Carpool subsidies,2130.4812805,2102.7850238535,-27.696256646499933,-0.012999999999999968,NW
+56,2,"Worker, traveling for work",Emergency ride home program,4370.4017695,4368.82842486298,-1.5733446370204547,-0.000360000000000104,NW
+57,2,"Worker, traveling for work",First/ last-mile connections to transit,728.7238894,726.7019099644426,-2.0219794355573413,-0.002774685261412457,NW
+58,2,"Worker, traveling for work",New resident/ employee kits,4370.4017695,4369.135480987541,-1.2662885124591412,-0.00028974190000019426,NW
+59,2,"Worker, traveling for work",Require employees to pay for parking,4370.4017695,4162.106394478663,-208.29537502133735,-0.04766046373012694,NW
+60,2,"Worker, traveling for work",Telework/ hybrid work schedule,4370.4017695,3560.9086721334,-809.4930973666001,-0.18522166612137603,NW
+61,2,"Worker, traveling for work",Transit subsidies,4370.4017695,4208.828369495735,-161.57340000426484,-0.036969919134631365,NW
+62,3,"College/university resident, traveling for school",Emergency ride home program,18699.8311923,18693.099253070774,-6.731939229226555,-0.0003599999999999227,SW
+63,3,"College/university resident, traveling for school",First/ last-mile connections to transit,18207.26465,18159.44660308262,-47.81804691738216,-0.002626316903532358,SW
+64,3,"College/university resident, traveling for school",Transit subsidies,18699.8311923,17764.839632685,-934.9915596149986,-0.04999999999999992,SW
+65,3,"College/university student, traveling for school",Emergency ride home program,10681.074137,10677.22895031068,-3.8451866893192346,-0.00035999999999992836,SW
+66,3,"College/university student, traveling for school",First/ last-mile connections to transit,8198.701519,8165.00678568989,-33.69473331010977,-0.004109764605044377,SW
+67,3,"College/university student, traveling for school",Transit subsidies,10681.074137,10177.75187031329,-503.32226668670955,-0.04712281370121432,SW
+68,3,"Employed resident, traveling for work",Carpool subsidies,56516.417378,55781.703952086,-734.7134259140003,-0.013000000000000005,SW
+69,3,"Employed resident, traveling for work",Emergency ride home program,61500.425849,61478.28569569436,-22.140153305641434,-0.00036000000000002333,SW
+70,3,"Employed resident, traveling for work",First/ last-mile connections to transit,49872.857485,49736.0063620423,-136.85112295769795,-0.002744000040480094,SW
+71,3,"Employed resident, traveling for work",New resident/ employee kits,61500.425849,61423.6187359125,-76.80711308749596,-0.0012488875000000485,SW
+72,3,"Employed resident, traveling for work",Transit subsidies,61500.425849,59235.896268858254,-2264.529580141745,-0.03682136422440019,SW
+73,3,"K-12 resident, traveling for school",First/ last-mile connections to transit,12288.00785,12241.980737135329,-46.027112864670926,-0.0037456936410299353,SW
+74,3,"K-12 resident, traveling for school",Transit subsidies,22124.287940000002,21094.14861293456,-1030.1393270654407,-0.046561468096018674,SW
+75,3,"K-12 student, traveling for school",First/ last-mile connections to transit,10102.2415892,10060.859200667011,-41.38238853298935,-0.004096357047848668,SW
+76,3,"K-12 student, traveling for school",Transit subsidies,15246.56630263,14500.873552685738,-745.6927499442627,-0.04890889759326546,SW
+77,3,Other-San Francisco superdistrict resident making discretionary travel,First/ last-mile connections to transit,38078.5414348,37945.81153657881,-132.7298982211869,-0.003485687561023148,SW
+78,3,Other-San Francisco superdistrict resident making discretionary travel,New resident/ employee kits,100282.27944079999,100157.03815553487,-125.24128526511777,-0.0012488874999999568,SW
+79,3,Other-San Francisco superdistrict resident making discretionary travel,Parking meter expansion,100282.27944079999,90143.65615639207,-10138.62328440792,-0.10110084594151145,SW
+80,3,Other-San Francisco superdistrict resident making discretionary travel,Transit subsidies,100282.27944079999,95421.5704056999,-4860.709035100095,-0.048470268747426465,SW
+81,3,Other-county resident making discretionary travel,First/ last-mile connections to transit,34824.617887,34738.86106965899,-85.7568173410109,-0.002462534337613618,SW
+82,3,Other-county resident making discretionary travel,Parking meter expansion,40152.60357038,39327.82737306967,-824.7761973103334,-0.02054103903535558,SW
+83,3,Other-county resident making discretionary travel,Transit subsidies,40152.60357038,38228.81459654159,-1923.788973838411,-0.04791193603339741,SW
+84,3,"Resident, discretionary travel",First/ last-mile connections to transit,110233.4285452,109859.82089946151,-373.60764573849156,-0.003389240910576394,SW
+85,3,"Resident, discretionary travel",New resident/ employee kits,195379.5843135,195135.5771928957,-244.0071206043067,-0.0012488874999999,SW
+86,3,"Resident, discretionary travel",Transit subsidies,195379.5843135,187665.95383271843,-7713.630480781576,-0.039480227721257324,SW
+87,3,"Worker, traveling for work",Carpool subsidies,6301.41450818,6219.49611957366,-81.91838860634016,-0.013000000000000025,SW
+88,3,"Worker, traveling for work",Emergency ride home program,6479.073301779999,6476.740835391359,-2.3324663886405688,-0.00035999999999996435,SW
+89,3,"Worker, traveling for work",First/ last-mile connections to transit,4615.263397,4597.35881595802,-17.904581041979327,-0.0038794277816554547,SW
+90,3,"Worker, traveling for work",New resident/ employee kits,6479.073301779999,6477.196042771303,-1.8772590086964556,-0.0002897418999999144,SW
+91,3,"Worker, traveling for work",Require employees to pay for parking,6479.073301779999,6087.924486438553,-391.1488153414466,-0.06037110511374923,SW
+92,3,"Worker, traveling for work",Telework/ hybrid work schedule,6479.073301779999,5072.287042966799,-1406.7862588132002,-0.2171276960899197,SW
+93,3,"Worker, traveling for work",Transit subsidies,6479.073301779999,6233.118048459286,-245.95525332071338,-0.03796148644485037,SW
+94,4,"College/university resident, traveling for school",Emergency ride home program,3891.692448,3890.2914387187197,-1.4010092812800394,-0.00036000000000001016,SE
+95,4,"College/university resident, traveling for school",First/ last-mile connections to transit,2507.563972,2500.943723065571,-6.620248934429128,-0.0026401116814375445,SE
+96,4,"College/university resident, traveling for school",Transit subsidies,3891.692448,3715.6167125892107,-176.0757354107891,-0.0452440005893264,SE
+97,4,"Employed resident, traveling for work",Carpool subsidies,39091.7642512,38583.5713159344,-508.1929352656007,-0.013000000000000017,SE
+98,4,"Employed resident, traveling for work",Emergency ride home program,41745.844116199994,41730.81561231817,-15.0285038818256,-0.0003599999999998467,SE
+99,4,"Employed resident, traveling for work",First/ last-mile connections to transit,24085.8972892,24001.47855069005,-84.4187385099467,-0.0035049032010860425,SE
+100,4,"Employed resident, traveling for work",New resident/ employee kits,41745.844116199994,41693.70825330633,-52.135862893665035,-0.0012488874999998637,SE
+101,4,"Employed resident, traveling for work",Transit subsidies,41745.844116199994,40492.37438836951,-1253.4697278304811,-0.030026215887297307,SE
+102,4,"K-12 resident, traveling for school",First/ last-mile connections to transit,11591.531531,11548.545356259126,-42.98617474087405,-0.003708412009742912,SE
+103,4,"K-12 resident, traveling for school",Transit subsidies,19789.008923,18895.408344779535,-893.6005782204666,-0.04515640887815605,SE
+104,4,"K-12 student, traveling for school",First/ last-mile connections to transit,2389.263826,2379.6443925975504,-9.619433402449431,-0.004026107664532745,SE
+105,4,"K-12 student, traveling for school",Transit subsidies,6360.773953,6059.209307660147,-301.5646453398531,-0.04741005537504173,SE
+106,4,Other-San Francisco superdistrict resident making discretionary travel,First/ last-mile connections to transit,23289.8519118,23216.494640169924,-73.35727163007687,-0.003149752600741518,SE
+107,4,Other-San Francisco superdistrict resident making discretionary travel,New resident/ employee kits,44089.2515287,44034.189013581454,-55.06251511854498,-0.0012488874999999015,SE
+108,4,Other-San Francisco superdistrict resident making discretionary travel,Parking meter expansion,44089.2515287,39844.737829225065,-4244.513699474934,-0.09627094024746502,SE
+109,4,Other-San Francisco superdistrict resident making discretionary travel,Transit subsidies,44089.2515287,41968.42272148086,-2120.8288072191353,-0.048103080312864394,SE
+110,4,Other-county resident making discretionary travel,First/ last-mile connections to transit,13142.19526202,12049.939276203513,-1092.2559858164877,-0.08311061919563995,SE
+111,4,Other-county resident making discretionary travel,Parking meter expansion,22372.36873045,21088.517695900544,-1283.8510345494578,-0.057385565650992836,SE
+112,4,Other-county resident making discretionary travel,Transit subsidies,22372.36873045,20947.020110261597,-1425.3486201884043,-0.0637102238641556,SE
+113,4,"Resident, discretionary travel",First/ last-mile connections to transit,79332.79993691,79074.28673132972,-258.5132055802824,-0.0032585917273292627,SE
+114,4,"Resident, discretionary travel",New resident/ employee kits,117696.83857711,117549.84846662154,-146.99011048846296,-0.0012488874999999362,SE
+115,4,"Resident, discretionary travel",Transit subsidies,117696.83857711,113294.40330603247,-4402.435271077527,-0.037404872758695536,SE
+116,4,"Worker, traveling for work",Carpool subsidies,2543.5961376,2510.5293878111997,-33.06674978880028,-0.01300000000000011,SE
+117,4,"Worker, traveling for work",Emergency ride home program,2662.5154606,2661.556955034184,-0.9585055658162673,-0.0003600000000001004,SE
+118,4,"Worker, traveling for work",First/ last-mile connections to transit,2444.34220113,2435.796935247018,-8.545265882981766,-0.0034959368123789534,SE
+119,4,"Worker, traveling for work",New resident/ employee kits,2662.5154606,2661.7440183116664,-0.7714422883336738,-0.0002897419000000205,SE
+120,4,"Worker, traveling for work",Require employees to pay for parking,2662.5154606,2361.4657117939114,-301.0497488060887,-0.11306967161732345,SE
+121,4,"Worker, traveling for work",Telework/ hybrid work schedule,2662.5154606,2219.1097260516,-443.40573454840023,-0.1665363980453576,SE
+122,4,"Worker, traveling for work",Transit subsidies,2662.5154606,2548.0639271845193,-114.45153341548075,-0.04298624181122652,SE
